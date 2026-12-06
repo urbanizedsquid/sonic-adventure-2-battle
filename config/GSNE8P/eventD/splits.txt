@@ -112,7 +112,7 @@ event/scene_bindings.c:
 	.bss        start:0x000014C0 end:0x00001BA4 align:8
 
 
-EVENT/timed_tracks.c:
+event/timed_tracks.c:
 	.text       start:0x0000A760 end:0x0000C758
 	.rodata     start:0x00000180 end:0x00000198
 	.bss        start:0x00001F10 end:0x00001F30 align:8

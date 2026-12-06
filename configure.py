@@ -10593,7 +10593,7 @@ config.libs = [
             Object(Matching, 'event/scene_bindings.c'),
             Object(Matching, 'event/event_sprites.c'),
             Object(Matching, 'event/timed_sprite_cues.c'),
-            Object(Matching, 'EVENT/timed_tracks.c', source='event/timed_tracks.c'),
+            Object(Matching, 'event/timed_tracks.c'),
             Object(Matching, 'advertise/story_summary.c', source='menu/advertise/story_summary.c'),
             Object(Matching, 'advertise/system_save.c', source='menu/advertise/system_save.c'),
             Object(Matching, 'advertiseD/menu_text_lookup.c', extra_cflags=['-O1', '-opt', 'peep'], source='menu/advertise/menu_text_lookup.c'),
