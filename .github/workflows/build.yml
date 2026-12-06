@@ -1,0 +1,65 @@
+name: Build
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  packages: read
+
+jobs:
+  build:
+    if: github.repository == 'urbanizedsquid/sonic-adventure-2-battle'
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    container:
+      image: ghcr.io/urbanizedsquid/sonic-adventure-2-battle-build:main
+      credentials:
+        username: ${{ github.actor }}
+        password: ${{ secrets.GITHUB_TOKEN }}
+    steps:
+      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
+        with:
+          persist-credentials: false
+
+      - name: Copy the original inputs from the build image
+        run: |
+          git config --global --add safe.directory "$GITHUB_WORKSPACE"
+          mkdir -p orig/GSNE8P
+          cp -R /orig/GSNE8P/. orig/GSNE8P/
+
+      - name: Restore downloaded tools
+        uses: actions/cache@v4
+        with:
+          path: build/tools
+          key: tools-${{ hashFiles('build.py', 'configure.py', 'tools/download_tool.py') }}
+
+      - name: Build and verify the 95 outputs
+        run: python build.py
+
+      - name: Generate and check the progress report
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          import subprocess
+
+          from build import ninja_command
+
+          subprocess.run([ninja_command(), 'progress'], check=True)
+          measures = json.loads(Path('build/GSNE8P/report.json').read_bytes())['measures']
+          for name in ('code', 'data', 'functions'):
+              matched = int(measures[f'matched_{name}'])
+              total = int(measures[f'total_{name}'])
+              print(f'{name}: {matched}/{total}')
+              if matched != total:
+                  raise SystemExit(f'{name} is not fully matched')
+          PY
+
+      - name: Upload the progress report
+        uses: actions/upload-artifact@v4
+        with:
+          name: GSNE8P_report
+          path: build/GSNE8P/report.json
