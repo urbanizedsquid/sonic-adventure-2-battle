@@ -1,5 +1,8 @@
 # Sonic Adventure 2: Battle (GameCube)
 
+[![Code](https://bytematch.dev/urbanizedsquid/sonic-adventure-2-battle.svg?mode=shield&label=Code&measure=matched_code_percent)](https://bytematch.dev/urbanizedsquid/sonic-adventure-2-battle)
+[![Data](https://bytematch.dev/urbanizedsquid/sonic-adventure-2-battle.svg?mode=shield&label=Data&measure=matched_data_percent)](https://bytematch.dev/urbanizedsquid/sonic-adventure-2-battle)
+
 This is a matching decompilation of the US GameCube release of Sonic Adventure 2: Battle
 ([GSNE8P build record](https://github.com/urbanizedsquid/sonic-adventure-2-battle/releases/latest/download/GSNE8P-build-verification.md)). The project covers the main executable and 94 relocatable modules.
 
